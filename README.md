@@ -1,6 +1,6 @@
 # Hi, I'm a Software Engineer 👋
 
-**Tech Lead | Software Engineer | Applied AI Engineering & Infrastructure**
+**Tech Lead | Software Engineer | Applied AI, Distributed Systems & Infrastructure**
 
 I design, build, and lead the development of scalable software systems and AI-powered applications, combining software engineering, technical leadership, applied artificial intelligence, and infrastructure.
 
