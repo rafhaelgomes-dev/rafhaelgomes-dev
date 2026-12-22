@@ -1,81 +1,75 @@
 # Rafhael Gomes
 
-Tech Lead & Engenheiro de Software
+Tech Lead & Software Engineer
 
-Desenvolvo software que conecta operações de negócio, sistemas distribuídos
-e IA. Trabalho diretamente com clientes e times de produto, desde o
-entendimento do problema até o desenho da solução e seu acompanhamento
-em produção.
+I build software that connects business operations, distributed systems,
+and AI. I work directly with customers and product teams, from understanding
+the problem to designing the solution and supporting it in production.
 
-Meu foco é Forward Deployed Engineering: trabalhar perto dos usuários
-e incorporar IA aos sistemas e processos que eles já usam.
+My focus is Forward Deployed Engineering: working close to users and
+bringing AI into their existing systems and workflows.
 
-## No que já trabalhei
+## Things I've worked on
 
-- **Integrações com ERPs e varejo:** sincronização de vendas, estoque,
-  produtos, pedidos e notas fiscais entre sistemas com diferentes
-  modelos de dados e regras de negócio.
+- **ERP and retail integrations:** synchronizing sales, inventory, products,
+  orders, and invoices across systems with different data models and
+  business rules.
 
-- **Conexão entre sistemas locais e a nuvem:** agentes em Go conectando
-  bancos de dados de lojas a serviços na nuvem por WebSockets, com
-  cache e tratamento de reconexão.
+- **On-premise to cloud connectivity:** Go agents connecting local retail
+  databases to cloud services through WebSockets, with caching and
+  reconnection handling.
 
-- **Processamento distribuído:** filas, processamento em segundo plano,
-  conciliação de dados e sincronização incremental. Redução de
-  processamento redundante e investigação de problemas de memória
-  e concorrência em produção.
+- **Distributed processing:** queues, background workers, data reconciliation,
+  and incremental synchronization. Reducing redundant processing and
+  investigating memory and concurrency issues in production.
 
-- **IA aplicada:** classificação de produtos, ferramentas para assistentes
-  de negócio, integrações MCP e avaliações da escolha de ferramentas
-  e da precisão das respostas.
+- **Applied AI:** product classification, tools for business assistants,
+  MCP integrations, and evaluations of tool selection and response accuracy.
 
-- **Agendamento na nuvem:** serviço de tarefas agendadas com AWS EventBridge
-  e SQS, histórico de execução e painel de operação.
+- **Cloud scheduling:** a job scheduling service built with AWS EventBridge
+  and SQS, with execution history and an operational dashboard.
 
-- **Aplicações de negócio:** SaaS para saúde, sistemas de RH, faturamento
-  e obrigações regulatórias, incluindo eSocial.
+- **Business applications:** healthcare SaaS, HR systems, billing,
+  and regulatory reporting, including eSocial.
 
-## No que estou trabalhando agora
+## What I'm working on now
 
-Estou liderando o discovery técnico de uma plataforma B2B de devolução
-e pós-venda.
+I'm leading technical discovery for a B2B returns and after-sales platform.
 
-O trabalho envolve entender os processos dos clientes, definir políticas
-de devolução e desenhar fluxos que passam por logística, notas fiscais
-e crédito. Também estou avaliando como usar IA para analisar imagens
-de defeitos em produtos e automatizar partes do processo.
+The work involves understanding customer processes, defining return
+policies, and designing workflows across logistics, invoicing, and credit.
+I'm also evaluating how AI can assess product defect images and automate
+parts of the process.
 
-O projeto está em discovery, com validação das regras de negócio
-e da viabilidade técnica antes da implementação.
+This is currently in discovery, with business rules and technical
+feasibility being validated before implementation.
 
-## Infraestrutura & DevOps
+## Infrastructure & DevOps
 
-Trabalho com investigação de problemas em produção, deploys e
-observabilidade. Também estou aprofundando meus conhecimentos em AWS
-com prática em infraestrutura, principalmente redes, gestão de acesso
-e automação de deploys.
+I work on production troubleshooting, deployments, and observability.
+I'm also deepening my AWS knowledge through hands-on infrastructure work,
+with a focus on networking, access management, and deployment automation.
 
-Recuperação de falhas e operação diária fazem parte das minhas
-preocupações desde a primeira entrega.
+I care about recovery and day-to-day operations as much as the initial
+release.
 
-## Engenharia com IA
+## Engineering with AI
 
-Desenvolvo skills reutilizáveis e fluxos com agentes para desenvolvimento,
-revisão de código, testes e documentação. Meu ambiente combina uma base
-de conhecimento persistente com ferramentas e instruções específicas
-de cada projeto, usando Claude Code e Codex.
+I build reusable skills and agent workflows for development, review,
+testing, and documentation. My setup combines a persistent knowledge base
+with project-specific tools and instructions across Claude Code and Codex.
 
-Também estou experimentando avaliação de risco de pull requests
-com apoio de IA, usando mudanças anteriores para avaliar a abordagem.
+I'm also experimenting with AI-assisted pull request risk assessment,
+using historical changes to evaluate the approach.
 
-## Tecnologias
+## Technologies
 
 TypeScript, Node.js, Python, Go, React, Vue, PostgreSQL, SQL Server,
-Redis, RabbitMQ, Docker e AWS.
+Redis, RabbitMQ, Docker, and AWS.
 
-## Escrita
+## Writing
 
-Escrevo sobre engenharia de software, IA aplicada e aprendizados
-de construir e operar produtos.
+I write about software engineering, applied AI, and lessons from
+building and operating products.
 
-[Leia meu blog](https://rafhaeldev.com)
+[Read my blog](https://rafhaeldev.com)
